@@ -1,4 +1,9 @@
 # Kris Estacio
+
+##Contact
+*Email
+*Website
+
 ## My Bio
 
 Short Description of yourself, major and why this major.
